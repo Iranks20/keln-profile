@@ -1,0 +1,714 @@
+@media (max-width: 1200px) {
+  .container {
+    width: min(1000px, 92vw);
+  }
+  
+  .hero-inner {
+    gap: 24px;
+  }
+  
+  .projects {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .container {
+    width: min(900px, 95vw);
+  }
+  
+  .hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 32px;
+  }
+  
+  .hero-media {
+    order: -1;
+  }
+  
+  .grid-2 {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .projects {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+  
+  .forms-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  
+  .elements-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .approach-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .hobbies-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .learning-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 95vw;
+    padding: 0 16px;
+  }
+  
+  .site-header {
+    padding: 0 16px;
+  }
+  
+  .header-inner {
+    padding: 12px 0;
+  }
+  
+  .nav {
+    gap: 12px;
+  }
+  
+  .nav a {
+    font-size: 0.9rem;
+  }
+  
+  .hero {
+    padding: 48px 0 32px;
+  }
+  
+  .hero h1 {
+    font-size: clamp(1.8rem, 6vw, 2.5rem);
+  }
+  
+  .section {
+    padding: 40px 0;
+  }
+  
+  .section h2 {
+    font-size: 1.5rem;
+  }
+  
+  .projects {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .approach-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .hobbies-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .filter-tabs {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .filter-btn {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+  
+  .cta {
+    justify-content: center;
+  }
+  
+  .btn {
+    padding: 12px 20px;
+    font-size: 0.95rem;
+  }
+  
+  .btn-sm {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+  
+  .card-body {
+    padding: 14px;
+  }
+  
+  .contact-form {
+    padding: 16px;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    padding: 10px 12px;
+  }
+  
+  .highlights {
+    padding: 16px;
+  }
+  
+  .chips {
+    gap: 8px;
+  }
+  
+  .chip {
+    padding: 6px 10px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav a:not(.btn-sm) {
+    display: none;
+  }
+  
+  .nav .btn-sm {
+    display: inline-flex;
+  }
+  
+  .hero {
+    padding: 32px 0 24px;
+  }
+  
+  .hero h1 {
+    font-size: clamp(1.5rem, 8vw, 2rem);
+  }
+  
+  .subtitle {
+    font-size: 0.95rem;
+  }
+  
+  .section {
+    padding: 32px 0;
+  }
+  
+  .section h2 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+  }
+  
+  .cta {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .btn {
+    width: 100%;
+    max-width: 280px;
+    justify-content: center;
+  }
+  
+  .btn-outline {
+    width: 100%;
+    max-width: 280px;
+  }
+  
+  .card-actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .card-actions .btn {
+    width: 100%;
+    max-width: none;
+  }
+  
+  .contact-form {
+    padding: 14px;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+  
+  .contact-form label {
+    font-size: 0.9rem;
+  }
+  
+  .highlights {
+    padding: 14px;
+  }
+  
+  .highlights li {
+    padding: 6px 0;
+    font-size: 0.9rem;
+  }
+  
+  .chips {
+    justify-content: center;
+  }
+  
+  .chip {
+    padding: 5px 8px;
+    font-size: 0.8rem;
+  }
+  
+  .gallery-overlay h3 {
+    font-size: 1rem;
+  }
+  
+  .gallery-overlay p {
+    font-size: 0.85rem;
+  }
+  
+  .gallery-tags {
+    gap: 4px;
+  }
+  
+  .tag {
+    padding: 2px 6px;
+    font-size: 0.7rem;
+  }
+  
+  .form-group {
+    margin-bottom: 16px;
+  }
+  
+  .form-group label {
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+  }
+  
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+  
+  .radio-group,
+  .checkbox-group {
+    gap: 8px;
+  }
+  
+  .radio-label,
+  .checkbox-label {
+    font-size: 0.85rem;
+  }
+  
+  .password-requirements {
+    gap: 4px;
+  }
+  
+  .requirement {
+    font-size: 0.8rem;
+    padding: 2px 0;
+  }
+  
+  .validation-message {
+    font-size: 0.8rem;
+  }
+  
+  .error-message {
+    font-size: 0.8rem;
+  }
+  
+  .range-value {
+    font-size: 0.9rem;
+  }
+  
+  .stat-card h3 {
+    font-size: 1.5rem;
+  }
+  
+  .stat-card p {
+    font-size: 0.8rem;
+  }
+  
+  .approach-item h3 {
+    font-size: 1rem;
+  }
+  
+  .approach-item p {
+    font-size: 0.85rem;
+  }
+  
+  .hobby-card h3 {
+    font-size: 1rem;
+  }
+  
+  .hobby-card p {
+    font-size: 0.85rem;
+  }
+  
+  .learning-item h3 {
+    font-size: 1rem;
+  }
+  
+  .learning-item ul {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: 100vw;
+    padding: 0 12px;
+  }
+  
+  .site-header {
+    padding: 0 12px;
+  }
+  
+  .hero {
+    padding: 24px 0 20px;
+  }
+  
+  .hero h1 {
+    font-size: clamp(1.3rem, 10vw, 1.8rem);
+  }
+  
+  .eyebrow {
+    font-size: 0.7rem;
+  }
+  
+  .subtitle {
+    font-size: 0.9rem;
+  }
+  
+  .section {
+    padding: 24px 0;
+  }
+  
+  .section h2 {
+    font-size: 1.2rem;
+  }
+  
+  .btn {
+    padding: 10px 16px;
+    font-size: 0.9rem;
+  }
+  
+  .btn-sm {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+  
+  .card-body {
+    padding: 12px;
+  }
+  
+  .card-body h3 {
+    font-size: 1rem;
+  }
+  
+  .card-body p {
+    font-size: 0.85rem;
+  }
+  
+  .contact-form {
+    padding: 12px;
+  }
+  
+  .highlights {
+    padding: 12px;
+  }
+  
+  .highlights li {
+    padding: 4px 0;
+    font-size: 0.85rem;
+  }
+  
+  .chip {
+    padding: 4px 6px;
+    font-size: 0.75rem;
+  }
+  
+  .filter-tabs {
+    gap: 6px;
+  }
+  
+  .filter-btn {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+  
+  .gallery-overlay {
+    padding: 12px;
+  }
+  
+  .gallery-overlay h3 {
+    font-size: 0.9rem;
+  }
+  
+  .gallery-overlay p {
+    font-size: 0.8rem;
+  }
+  
+  .tag {
+    padding: 1px 4px;
+    font-size: 0.65rem;
+  }
+  
+  .form-group {
+    margin-bottom: 12px;
+  }
+  
+  .form-group label {
+    font-size: 0.85rem;
+  }
+  
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 6px 8px;
+    font-size: 0.85rem;
+  }
+  
+  .radio-label,
+  .checkbox-label {
+    font-size: 0.8rem;
+  }
+  
+  .requirement {
+    font-size: 0.75rem;
+  }
+  
+  .validation-message,
+  .error-message {
+    font-size: 0.75rem;
+  }
+  
+  .range-value {
+    font-size: 0.85rem;
+  }
+  
+  .stat-card {
+    padding: 12px;
+  }
+  
+  .stat-card h3 {
+    font-size: 1.3rem;
+  }
+  
+  .stat-card p {
+    font-size: 0.75rem;
+  }
+  
+  .approach-item {
+    padding: 12px;
+  }
+  
+  .approach-item h3 {
+    font-size: 0.9rem;
+  }
+  
+  .approach-item p {
+    font-size: 0.8rem;
+  }
+  
+  .hobby-card {
+    padding: 12px;
+  }
+  
+  .hobby-card h3 {
+    font-size: 0.9rem;
+  }
+  
+  .hobby-card p {
+    font-size: 0.8rem;
+  }
+  
+  .learning-item h3 {
+    font-size: 0.9rem;
+  }
+  
+  .learning-item ul {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .container {
+    padding: 0 8px;
+  }
+  
+  .site-header {
+    padding: 0 8px;
+  }
+  
+  .hero h1 {
+    font-size: clamp(1.1rem, 12vw, 1.5rem);
+  }
+  
+  .btn {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+  
+  .btn-sm {
+    padding: 5px 10px;
+    font-size: 0.75rem;
+  }
+  
+  .card-body {
+    padding: 10px;
+  }
+  
+  .contact-form {
+    padding: 10px;
+  }
+  
+  .highlights {
+    padding: 10px;
+  }
+  
+  .chip {
+    padding: 3px 5px;
+    font-size: 0.7rem;
+  }
+  
+  .filter-btn {
+    padding: 5px 8px;
+    font-size: 0.75rem;
+  }
+  
+  .gallery-overlay {
+    padding: 10px;
+  }
+  
+  .tag {
+    padding: 1px 3px;
+    font-size: 0.6rem;
+  }
+  
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 5px 6px;
+    font-size: 0.8rem;
+  }
+  
+  .stat-card {
+    padding: 10px;
+  }
+  
+  .approach-item,
+  .hobby-card {
+    padding: 10px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .container {
+    width: min(1200px, 90vw);
+  }
+  
+  .hero-inner {
+    gap: 48px;
+  }
+  
+  .projects {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+  }
+  
+  .gallery-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+  
+  .approach-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+  
+  .hobbies-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (min-width: 1600px) {
+  .container {
+    width: min(1300px, 85vw);
+  }
+  
+  .hero h1 {
+    font-size: 3.5rem;
+  }
+  
+  .section h2 {
+    font-size: 2rem;
+  }
+  
+  .projects {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  
+  .gallery-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+  .hero {
+    padding: 20px 0;
+  }
+  
+  .section {
+    padding: 20px 0;
+  }
+  
+  .hero-inner {
+    gap: 20px;
+  }
+  
+  .hero-media img {
+    max-height: 200px;
+    object-fit: cover;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-inner,
+  .grid-2,
+  .projects,
+  .gallery-grid,
+  .approach-grid,
+  .hobbies-grid,
+  .learning-grid,
+  .forms-grid,
+  .elements-grid {
+    transition: none;
+  }
+  
+  .card,
+  .gallery-card,
+  .stat-card,
+  .approach-item,
+  .hobby-card,
+  .learning-item {
+    transition: none;
+  }
+  
+  .btn,
+  .filter-btn,
+  .chip,
+  .tag {
+    transition: none;
+  }
+}

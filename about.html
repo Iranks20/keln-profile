@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About - Kellen's Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="animations.css" />
+  <link rel="stylesheet" href="utilities.css" />
+  <meta name="description" content="Learn more about Kellen's background, experience, and journey in web development." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">KELLEN<span>.</span></a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="forms.html">Forms</a>
+        <a href="#contact" class="btn btn-sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1 class="fade-in">About Me</h1>
+        <p class="subtitle slide-up">My journey in web development and passion for creating digital experiences</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <div class="about-content">
+            <h2>My Story</h2>
+            <p>I started my journey in web development three years ago when I discovered the power of turning ideas into interactive experiences. What began as curiosity about how websites work has evolved into a deep passion for creating clean, efficient, and user-friendly applications.</p>
+            
+            <p>I believe in the importance of writing maintainable code and creating delightful user experiences. Every project is an opportunity to learn something new and push the boundaries of what's possible with modern web technologies.</p>
+
+            <h3>Education & Learning</h3>
+            <ul class="education-list">
+              <li>Self-taught developer with 3+ years of experience</li>
+              <li>Completed multiple online courses in web development</li>
+              <li>Active participant in coding communities and forums</li>
+              <li>Continuous learner always exploring new technologies</li>
+            </ul>
+          </div>
+
+          <div class="about-stats">
+            <div class="stat-card">
+              <h3>3+</h3>
+              <p>Years Experience</p>
+            </div>
+            <div class="stat-card">
+              <h3>15+</h3>
+              <p>Projects Completed</p>
+            </div>
+            <div class="stat-card">
+              <h3>10+</h3>
+              <p>Technologies Mastered</p>
+            </div>
+            <div class="stat-card">
+              <h3>100%</h3>
+              <p>Client Satisfaction</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2>My Approach</h2>
+        <div class="approach-grid">
+          <div class="approach-item">
+            <div class="approach-icon">🎯</div>
+            <h3>Problem-First Thinking</h3>
+            <p>I start every project by understanding the core problem and working backwards to find the most elegant solution.</p>
+          </div>
+          <div class="approach-item">
+            <div class="approach-icon">⚡</div>
+            <h3>Performance Focused</h3>
+            <p>Every line of code is written with performance in mind, ensuring fast loading times and smooth user experiences.</p>
+          </div>
+          <div class="approach-item">
+            <div class="approach-icon">🔧</div>
+            <h3>Maintainable Code</h3>
+            <p>I write clean, well-documented code that's easy to understand and modify for future developers.</p>
+          </div>
+          <div class="approach-item">
+            <div class="approach-icon">📱</div>
+            <h3>Mobile-First Design</h3>
+            <p>All projects are designed mobile-first, ensuring great experiences across all devices and screen sizes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>When I'm Not Coding</h2>
+        <div class="hobbies-grid">
+          <div class="hobby-card">
+            <h3>Photography</h3>
+            <p>I love capturing moments and exploring different perspectives through the lens.</p>
+          </div>
+          <div class="hobby-card">
+            <h3>Reading</h3>
+            <p>Always learning from books about technology, design, and personal development.</p>
+          </div>
+          <div class="hobby-card">
+            <h3>Hiking</h3>
+            <p>Nature walks help me clear my mind and find inspiration for new projects.</p>
+          </div>
+          <div class="hobby-card">
+            <h3>Gaming</h3>
+            <p>Strategic games help me think differently and improve my problem-solving skills.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Kellen. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gallery - Kellen's Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="animations.css" />
+  <link rel="stylesheet" href="utilities.css" />
+  <meta name="description" content="Explore Kellen's project gallery showcasing various web development skills and techniques." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">KELLEN<span>.</span></a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="forms.html">Forms</a>
+        <a href="#contact" class="btn btn-sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1 class="fade-in">Project Gallery</h1>
+        <p class="subtitle slide-up">A showcase of my work demonstrating various HTML, CSS, and JavaScript techniques</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="html">HTML Focus</button>
+          <button class="filter-btn" data-filter="css">CSS Focus</button>
+          <button class="filter-btn" data-filter="js">JavaScript</button>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item" data-category="html css">
+            <div class="gallery-card">
+              <img src="https://picsum.photos/seed/gallery1/400/300" alt="HTML Structure Project" />
+              <div class="gallery-overlay">
+                <h3>Semantic HTML Structure</h3>
+                <p>Demonstrating proper use of semantic HTML elements for accessibility and SEO</p>
+                <div class="gallery-tags">
+                  <span class="tag">HTML5</span>
+                  <span class="tag">Accessibility</span>
+                  <span class="tag">SEO</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="css">
+            <div class="gallery-card">
+              <img src="https://picsum.photos/seed/gallery2/400/300" alt="CSS Grid Layout" />
+              <div class="gallery-overlay">
+                <h3>CSS Grid Layout</h3>
+                <p>Complex layouts using CSS Grid with responsive design principles</p>
+                <div class="gallery-tags">
+                  <span class="tag">CSS Grid</span>
+                  <span class="tag">Responsive</span>
+                  <span class="tag">Layout</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="css">
+            <div class="gallery-card">
+              <img src="https://picsum.photos/seed/gallery3/400/300" alt="CSS Animations" />
+              <div class="gallery-overlay">
+                <h3>CSS Animations</h3>
+                <p>Smooth transitions and keyframe animations for enhanced user experience</p>
+                <div class="gallery-tags">
+                  <span class="tag">Animations</span>
+                  <span class="tag">Transitions</span>
+                  <span class="tag">UX</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="js">
+            <div class="gallery-card">
+              <img src="https://picsum.photos/seed/gallery4/400/300" alt="Interactive Forms" />
+              <div class="gallery-overlay">
+                <h3>Interactive Forms</h3>
+                <p>Dynamic form validation and user interaction using JavaScript</p>
+                <div class="gallery-tags">
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">Forms</span>
+                  <span class="tag">Validation</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="html css">
+            <div class="gallery-card">
+              <img src="https://picsum.photos/seed/gallery5/400/300" alt="Flexbox Layout" />
+              <div class="gallery-overlay">
+                <h3>Flexbox Layout</h3>
+                <p>Modern CSS Flexbox for flexible and responsive component layouts</p>
+                <div class="gallery-tags">
+                  <span class="tag">Flexbox</span>
+                  <span class="tag">Components</span>
+                  <span class="tag">Responsive</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="js">
+            <div class="gallery-card">
+              <img src="https://picsum.photos/seed/gallery6/400/300" alt="DOM Manipulation" />
+              <div class="gallery-overlay">
+                <h3>DOM Manipulation</h3>
+                <p>Dynamic content updates and event handling with vanilla JavaScript</p>
+                <div class="gallery-tags">
+                  <span class="tag">DOM</span>
+                  <span class="tag">Events</span>
+                  <span class="tag">JavaScript</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="css">
+            <div class="gallery-card">
+              <img src="https://picsum.photos/seed/gallery7/400/300" alt="CSS Variables" />
+              <div class="gallery-overlay">
+                <h3>CSS Custom Properties</h3>
+                <p>Using CSS variables for maintainable and themeable stylesheets</p>
+                <div class="gallery-tags">
+                  <span class="tag">CSS Variables</span>
+                  <span class="tag">Theming</span>
+                  <span class="tag">Maintainable</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="html css js">
+            <div class="gallery-card">
+              <img src="https://picsum.photos/seed/gallery8/400/300" alt="Complete Project" />
+              <div class="gallery-overlay">
+                <h3>Full-Stack Project</h3>
+                <p>Complete web application combining HTML, CSS, and JavaScript</p>
+                <div class="gallery-tags">
+                  <span class="tag">Full-Stack</span>
+                  <span class="tag">Complete</span>
+                  <span class="tag">Integration</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2>Learning Objectives</h2>
+        <div class="learning-grid">
+          <div class="learning-item">
+            <h3>HTML Mastery</h3>
+            <ul>
+              <li>Semantic HTML structure</li>
+              <li>Form elements and validation</li>
+              <li>Accessibility best practices</li>
+              <li>SEO optimization</li>
+            </ul>
+          </div>
+          <div class="learning-item">
+            <h3>CSS Techniques</h3>
+            <ul>
+              <li>Flexbox and Grid layouts</li>
+              <li>CSS animations and transitions</li>
+              <li>Responsive design principles</li>
+              <li>CSS custom properties</li>
+            </ul>
+          </div>
+          <div class="learning-item">
+            <h3>JavaScript Fundamentals</h3>
+            <ul>
+              <li>DOM manipulation</li>
+              <li>Event handling</li>
+              <li>Form validation</li>
+              <li>Interactive features</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Kellen. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        
+        const filter = btn.getAttribute('data-filter');
+        
+        galleryItems.forEach(item => {
+          if (filter === 'all' || item.getAttribute('data-category').includes(filter)) {
+            item.style.display = 'block';
+            item.classList.add('fade-in');
+          } else {
+            item.style.display = 'none';
+            item.classList.remove('fade-in');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>

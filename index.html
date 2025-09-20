@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="One-page portfolio of Your Name: projects, skills, and contact." />
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">YN<span>.</span></a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="btn btn-sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">Hello, I’m</p>
+        <h1>KELLEN</h1>
+        <p class="subtitle">Full-Stack Developer • Problem Solver • Lifelong Learner</p>
+        <div class="cta">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="mailto:you@example.com" class="btn btn-outline">Email Me</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://picsum.photos/seed/portfolio/600/600" alt="Your portrait or a branded image" />
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container grid-2">
+      <div>
+        <h2>About</h2>
+        <p>
+          I’m a developer who enjoys building clean, reliable software.
+          I focus on writing maintainable code and creating delightful user experiences.
+        </p>
+        <p>
+          I’m currently open to freelance and full-time opportunities. Let’s build something great together.
+        </p>
+      </div>
+      <ul class="highlights">
+        <li><strong>Based:</strong> Your City, Country</li>
+        <li><strong>Experience:</strong> 3+ years</li>
+        <li><strong>Focus:</strong> Web Apps, APIs, UI Engineering</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section alt" id="skills">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="chips">
+        <span class="chip">HTML</span>
+        <span class="chip">CSS</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">TypeScript</span>
+        <span class="chip">React</span>
+        <span class="chip">Node.js</span>
+        <span class="chip">Express</span>
+        <span class="chip">MySQL</span>
+        <span class="chip">Git & GitHub</span>
+        <span class="chip">REST APIs</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="card">
+          <img src="https://picsum.photos/seed/app1/800/500" alt="Project 1 screenshot" />
+          <div class="card-body">
+            <h3>Project One</h3>
+            <p>A brief description of what this project does and why it’s useful.</p>
+            <div class="card-actions">
+              <a href="#" class="btn btn-sm">Live Demo</a>
+              <a href="#" class="btn btn-sm btn-outline">Source</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/app2/800/500" alt="Project 2 screenshot" />
+          <div class="card-body">
+            <h3>Project Two</h3>
+            <p>Short summary highlighting the tech stack and your contribution.</p>
+            <div class="card-actions">
+              <a href="#" class="btn btn-sm">Live Demo</a>
+              <a href="#" class="btn btn-sm btn-outline">Source</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/app3/800/500" alt="Project 3 screenshot" />
+          <div class="card-body">
+            <h3>Project Three</h3>
+            <p>Another quick blurb explaining features or results.</p>
+            <div class="card-actions">
+              <a href="#" class="btn btn-sm">Live Demo</a>
+              <a href="#" class="btn btn-sm btn-outline">Source</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section alt" id="contact">
+    <div class="container grid-2">
+      <div>
+        <h2>Contact</h2>
+        <p>Interested in working together? Drop a line and I’ll get back to you.</p>
+        <ul class="contact-list">
+          <li><strong>Email:</strong> <a href="mailto:you@example.com">you@example.com</a></li>
+          <li><strong>Phone:</strong> +256 700 000000</li>
+          <li><strong>LinkedIn:</strong> <a href="#" target="_blank" rel="noopener">linkedin.com/in/yourname</a></li>
+        </ul>
+      </div>
+      <form class="contact-form" action="mailto:you@example.com" method="post" enctype="text/plain">
+        <label>
+          Your Name
+          <input type="text" name="name" placeholder="Jane Doe" required />
+        </label>
+        <label>
+          Your Email
+          <input type="email" name="email" placeholder="jane@example.com" required />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="5" placeholder="How can I help?" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
